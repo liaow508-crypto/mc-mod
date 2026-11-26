@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"tin-item-recycler","version":"1.0.0","name":"Tin Item Recycler","environment":"*","entrypoints":{"main":["com.example.recycler.ItemRecyclerMod"],"client":["com.example.recycler.ItemRecyclerClient"]},"mixins":["tin-item-recycler.mixins.json"],"depends":{"fabricloader":">=0.15.0","minecraft":"~1.20.1","fabric-api":"*"}}

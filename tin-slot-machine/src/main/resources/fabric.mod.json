@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"tin-slot-machine","version":"1.0.0","name":"Tin Slot Machine","environment":"*","entrypoints":{"main":["com.example.slotmachine.SlotMachineMod"],"client":["com.example.slotmachine.SlotMachineClient"]},"depends":{"fabricloader":">=0.15.0","minecraft":"~1.20.1","fabric-api":"*"}}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"tin-stock-market","version":"1.0.0","name":"Tin Stock Market","environment":"*","entrypoints":{"main":["com.example.stockmarket.StockMarketMod"],"client":["com.example.stockmarket.StockMarketClient"]},"depends":{"fabricloader":">=0.15.0","minecraft":"~1.20.1","fabric-api":"*"}}

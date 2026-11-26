@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"tin-chance-exchanger","version":"1.0.0","name":"Tin Chance Exchanger","environment":"*","entrypoints":{"main":["com.example.chanceexchanger.ChanceExchangerMod"],"client":["com.example.chanceexchanger.ChanceExchangerClient"]},"depends":{"fabricloader":">=0.15.0","minecraft":"~1.20.1","fabric-api":"*"}}
