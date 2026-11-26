@@ -1,0 +1,27 @@
+name: Build 5 Fabric Mods
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.8'
+      - name: Build all 5 mods
+        run: |
+          for mod in tin-stock-market tin-slot-machine tin-loot-crates tin-item-recycler tin-chance-exchanger; do
+            cd $mod
+            gradle build
+            mkdir -p ../output_jars
+            cp build/libs/$mod-1.0.0.jar ../output_jars/
+            cd ..
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Minecraft-5-Mods-JARs
+          path: output_jars/*.jar
